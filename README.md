@@ -195,6 +195,7 @@ The best MCP servers give an agent access to code, databases, browsers, search a
 - [PostgreSQL MCP](https://github.com/crystaldba/postgres-mcp) - MCP server that lets agents query and inspect PostgreSQL databases through a defined set of tools (`Open Source`).
 - [Microsoft MCP servers](https://github.com/microsoft/mcp) - Microsoft's MCP servers for connecting agents to products, documentation and developer services (`Open Source`).
 - [Docker MCP Catalog](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) - Curated catalog of MCP servers distributed through Docker for easy setup and consistent runs (`Open Source`).
+- [Kling AI MCP](https://github.com/klingai-tech/claude-plugin) - Official Kling AI OAuth 2.1 remote MCP server (`https://kling.ai/mcp/plugin`) and MIT plugin/skills for AI video generation, image creation, motion transfer, and reusable brand/character Elements.
 
 ## MCP clients and hosts
 
