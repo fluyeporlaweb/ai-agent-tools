@@ -11,7 +11,7 @@
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Enlaces comprobados cada semana](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools es un directorio curado y con enlaces revisados de **303 agentes de IA open source, skills para agentes, servidores MCP y herramientas** en 16 categorías, para Claude Code, Cursor, Windsurf y cualquier cliente MCP. En inglés y español, enlaces revisados cada semana. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. ¿Quieres que tu herramienta salga aquí? Lee la [política de patrocinio](SPONSORED_PARTNERS.md).
+ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes de IA open source, skills para agentes, servidores MCP y herramientas** en 16 categorías, para Claude Code, Cursor, Windsurf y cualquier cliente MCP. En inglés y español, enlaces revisados cada semana. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. ¿Quieres que tu herramienta salga aquí? Lee la [política de patrocinio](SPONSORED_PARTNERS.md).
 
 ## Índice
 
@@ -20,7 +20,7 @@ ai-agent-tools es un directorio curado y con enlaces revisados de **303 agentes 
 - [Agentes de IA open source y frameworks](#agentes-de-ia-open-source-y-frameworks) (34)
 - [Agentes de código e IDEs](#agentes-de-código-e-ides) (28)
 - [SDKs, registro y herramientas MCP](#sdks-registro-y-herramientas-mcp) (18)
-- [Mejores servidores MCP](#mejores-servidores-mcp) (38)
+- [Mejores servidores MCP](#mejores-servidores-mcp) (39)
 - [Clientes y hosts MCP](#clientes-y-hosts-mcp) (12)
 - [Navegador, computer use y sandboxes](#navegador-computer-use-y-sandboxes) (24)
 - [APIs de datos, scraping y búsqueda](#apis-de-datos-scraping-y-búsqueda) (14)
@@ -194,6 +194,7 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [PostgreSQL MCP](https://github.com/crystaldba/postgres-mcp) - Servidor MCP que permite a los agentes consultar e inspeccionar bases de datos PostgreSQL mediante un conjunto definido de herramientas (`Open Source`).
 - [Microsoft MCP servers](https://github.com/microsoft/mcp) - Servidores MCP de Microsoft para conectar agentes con productos, documentación y servicios de desarrollo (`Open Source`).
 - [Docker MCP Catalog](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) - Catálogo de servidores MCP distribuidos a través de Docker para facilitar la instalación y mantener ejecuciones coherentes (`Open Source`).
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Servidores MCP Streamable HTTP (Docs y Spend con Ed25519) para emitir tarjetas virtuales Visa/Mastercard, eSIM de viaje y tarjetas regalo digitales desde saldo prepago (`Open Source`).
 
 ## Clientes y hosts MCP
 
