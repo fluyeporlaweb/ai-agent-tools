@@ -18,7 +18,7 @@ An awesome list, not a monorepo of every tool we build. Entries are curated (one
 - Open source AI agents and frameworks (34): https://github.com/fluyeporlaweb/ai-agent-tools#open-source-ai-agents-and-frameworks
 - Coding agents and IDEs (28): https://github.com/fluyeporlaweb/ai-agent-tools#coding-agents-and-ides
 - MCP SDKs, registry and tooling (18): https://github.com/fluyeporlaweb/ai-agent-tools#mcp-sdks-registry-and-tooling
-- Best MCP servers (39): https://github.com/fluyeporlaweb/ai-agent-tools#best-mcp-servers
+- Best MCP servers (40): https://github.com/fluyeporlaweb/ai-agent-tools#best-mcp-servers
 - MCP clients and hosts (12): https://github.com/fluyeporlaweb/ai-agent-tools#mcp-clients-and-hosts
 - Browser, computer use and sandboxes (24): https://github.com/fluyeporlaweb/ai-agent-tools#browser-computer-use-and-sandboxes
 - Data, scraping and search APIs (14): https://github.com/fluyeporlaweb/ai-agent-tools#data-scraping-and-search-apis
