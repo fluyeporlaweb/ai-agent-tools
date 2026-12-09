@@ -20,7 +20,7 @@ ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes 
 - [Agentes de IA open source y frameworks](#agentes-de-ia-open-source-y-frameworks) (34)
 - [Agentes de código e IDEs](#agentes-de-código-e-ides) (28)
 - [SDKs, registro y herramientas MCP](#sdks-registro-y-herramientas-mcp) (18)
-- [Mejores servidores MCP](#mejores-servidores-mcp) (39)
+- [Mejores servidores MCP](#mejores-servidores-mcp) (40)
 - [Clientes y hosts MCP](#clientes-y-hosts-mcp) (12)
 - [Navegador, computer use y sandboxes](#navegador-computer-use-y-sandboxes) (24)
 - [APIs de datos, scraping y búsqueda](#apis-de-datos-scraping-y-búsqueda) (14)
@@ -201,6 +201,7 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [Microsoft MCP servers](https://github.com/microsoft/mcp) - Servidores MCP de Microsoft para conectar agentes con productos, documentación y servicios de desarrollo (`Open Source`).
 - [Docker MCP Catalog](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) - Catálogo de servidores MCP distribuidos a través de Docker para facilitar la instalación y mantener ejecuciones coherentes (`Open Source`).
 - [SocialMediaScraper](https://github.com/aistudio12/socialmediascraper-mcp-node) - Adaptador stdio local MIT para consultar esquemas de datos sociales y preparar peticiones sin enviarlas; la obtención de datos reales requiere una clave de API del servicio (`Open Source`).
+- [Eventtia MCP](https://www.eventtia.com/mcp-server/) - Servidor MCP remoto oficial de Eventtia para que los agentes gestionen eventos, asistentes, inscripciones, agendas, check-ins y pagos (inicio de sesión con OAuth).
 
 ## Clientes y hosts MCP
 
