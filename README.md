@@ -12,7 +12,7 @@ English · [Español](README.es.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Links checked weekly](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools is a curated, link-checked directory of 304 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
+ai-agent-tools is a curated, link-checked directory of 305 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
 
 ## Contents
 
@@ -21,7 +21,7 @@ ai-agent-tools is a curated, link-checked directory of 304 open source AI agents
 - [Open source AI agents and frameworks](#open-source-ai-agents-and-frameworks) (34)
 - [Coding agents and IDEs](#coding-agents-and-ides) (28)
 - [MCP SDKs, registry and tooling](#mcp-sdks-registry-and-tooling) (18)
-- [Best MCP servers](#best-mcp-servers) (39)
+- [Best MCP servers](#best-mcp-servers) (40)
 - [MCP clients and hosts](#mcp-clients-and-hosts) (12)
 - [Browser, computer use and sandboxes](#browser-computer-use-and-sandboxes) (24)
 - [Data, scraping and search APIs](#data-scraping-and-search-apis) (14)
@@ -202,6 +202,7 @@ The best MCP servers give an agent access to code, databases, browsers, search a
 - [Microsoft MCP servers](https://github.com/microsoft/mcp) - Microsoft's MCP servers for connecting agents to products, documentation and developer services (`Open Source`).
 - [Docker MCP Catalog](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) - Curated catalog of MCP servers distributed through Docker for easy setup and consistent runs (`Open Source`).
 - [SocialMediaScraper](https://github.com/aistudio12/socialmediascraper-mcp-node) - Local MIT stdio adapter for inspecting social-data API schemas and preparing unsent requests; live retrieval needs the service API key (`Open Source`).
+- [Buddy MCP Server](https://buddy.works/docs/ai-agents/mcp) - Official remote MCP server for the Buddy.Works cloud, so agents can run pipelines, deploy to environments, start sandboxes and read build logs.
 
 ## MCP clients and hosts
 
