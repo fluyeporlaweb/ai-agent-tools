@@ -11,7 +11,7 @@
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Enlaces comprobados cada semana](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes de IA open source, skills para agentes, servidores MCP y herramientas** en 16 categorías, para Claude Code, Cursor, Windsurf y cualquier cliente MCP. En inglés y español, enlaces revisados cada semana. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. ¿Quieres que tu herramienta salga aquí? Lee la [política de patrocinio](SPONSORED_PARTNERS.md).
+ai-agent-tools es un directorio curado y con enlaces revisados de **305 agentes de IA open source, skills para agentes, servidores MCP y herramientas** en 16 categorías, para Claude Code, Cursor, Windsurf y cualquier cliente MCP. En inglés y español, enlaces revisados cada semana. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. ¿Quieres que tu herramienta salga aquí? Lee la [política de patrocinio](SPONSORED_PARTNERS.md).
 
 ## Índice
 
@@ -29,7 +29,7 @@ ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes 
 - [APIs de LLM, routers y runtimes](#apis-de-llm-routers-y-runtimes) (27)
 - [Flujos de trabajo y orquestación](#flujos-de-trabajo-y-orquestación) (14)
 - [Voz, habla y tiempo real](#voz-habla-y-tiempo-real) (15)
-- [Guardrails y seguridad](#guardrails-y-seguridad) (12)
+- [Guardrails y seguridad](#guardrails-y-seguridad) (13)
 - [Skills para agentes y marketplaces](#skills-para-agentes-y-marketplaces) (14)
 - [Marketing, SEO y prospección](#marketing-seo-y-prospección) (10)
 - [Hecho por fluyeporlaweb](#hecho-por-fluyeporlaweb) (4)
@@ -399,6 +399,7 @@ Herramientas de guardrails y seguridad que validan las salidas de los agentes, b
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - Framework para evaluar modelos de IA con tareas estructuradas, puntuadores y registros reproducibles (`Open Source`).
 - [PyRIT](https://github.com/Azure/PyRIT) - Kit de herramientas para pruebas de seguridad ofensiva en sistemas de IA generativa con prompts adversarios automatizados (`Open Source`).
 - [LangKit](https://github.com/whylabs/langkit) - Kit de herramientas para supervisar entradas y salidas de LLM con métricas de seguridad, relevancia y calidad (`Open Source`).
+- [Scavenger Security Labs](https://api.leanupjs.org/) - Servidor MCP Streamable HTTP y API x402 alojado con ocho escáneres de seguridad deterministas para servidores MCP, paquetes npm/PyPI, URLs, dominios, wallets y tokens EVM/Solana.
 
 ## Skills para agentes y marketplaces
 
