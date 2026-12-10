@@ -12,7 +12,7 @@ English · [Español](README.es.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Links checked weekly](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools is a curated, link-checked directory of 304 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
+ai-agent-tools is a curated, link-checked directory of 305 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
 
 ## Contents
 
@@ -30,7 +30,7 @@ ai-agent-tools is a curated, link-checked directory of 304 open source AI agents
 - [LLM APIs, routers and runtimes](#llm-apis-routers-and-runtimes) (27)
 - [Workflow and orchestration](#workflow-and-orchestration) (14)
 - [Voice, speech and realtime](#voice-speech-and-realtime) (15)
-- [Guardrails and safety](#guardrails-and-safety) (12)
+- [Guardrails and safety](#guardrails-and-safety) (13)
 - [Agent skills and marketplaces](#agent-skills-and-marketplaces) (14)
 - [Marketing, SEO and prospecting](#marketing-seo-and-prospecting) (10)
 - [Built by fluyeporlaweb](#built-by-fluyeporlaweb) (4)
@@ -400,6 +400,7 @@ Guardrails and safety tools that validate agent outputs, block prompt injection 
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - Framework for evaluating AI models with structured tasks, scorers and reproducible logs (`Open Source`).
 - [PyRIT](https://github.com/Azure/PyRIT) - Toolkit for red-teaming generative AI systems with automated adversarial prompts and scoring (`Open Source`).
 - [LangKit](https://github.com/whylabs/langkit) - Toolkit for monitoring LLM inputs and outputs with metrics for safety, relevance and quality (`Open Source`).
+- [Scavenger Security Labs](https://api.leanupjs.org/) - Hosted Streamable HTTP MCP and x402 API server with eight deterministic security scanners for MCP servers, npm/PyPI packages, URLs, domains, wallets, and EVM/Solana tokens.
 
 ## Agent skills and marketplaces
 
