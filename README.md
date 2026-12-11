@@ -18,7 +18,7 @@ ai-agent-tools is a curated, link-checked directory of 304 open source AI agents
 
 - [What this is](#what-this-is)
 - [Protocols and standards](#protocols-and-standards) (8)
-- [Open source AI agents and frameworks](#open-source-ai-agents-and-frameworks) (34)
+- [Open source AI agents and frameworks](#open-source-ai-agents-and-frameworks) (35)
 - [Coding agents and IDEs](#coding-agents-and-ides) (28)
 - [MCP SDKs, registry and tooling](#mcp-sdks-registry-and-tooling) (18)
 - [Best MCP servers](#best-mcp-servers) (39)
@@ -102,6 +102,7 @@ Open source AI agents and frameworks to build, run and orchestrate agents. LangG
 - [mcp-agent](https://github.com/lastmile-ai/mcp-agent) - Library for building agents that compose MCP servers and tools with a clear orchestration model (`Open Source`).
 - [Suna](https://github.com/kortix-ai/suna) - Open generalist agent that handles research, data and browser tasks from a conversation (`Open Source`).
 - [BeeAI Framework](https://github.com/i-am-bee/bee-agent-framework) - Framework for building and running multi-agent workflows with portable agents and tooling (`Open Source`).
+- [Agent Barn](https://agentbarn.dev) - Open-source control plane that runs agent runtimes on your own Kubernetes cluster and gives teams a Slack, Teams, Telegram, Discord or email front end, recording every conversation, tool call, log and cost (`Open Source`).
 
 ## Coding agents and IDEs
 
@@ -535,3 +536,4 @@ If you work on this repo with a coding agent, point it to [AGENTS.md](AGENTS.md)
 - X: [@fluyeporlaweb](https://x.com/fluyeporlaweb)
 - Telegram: [t.me/fluyeporlaweb](https://t.me/fluyeporlaweb)
 - Email: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com)
+
