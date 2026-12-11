@@ -17,7 +17,7 @@ ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes 
 
 - [Qué es esto](#qué-es-esto)
 - [Protocolos y estándares](#protocolos-y-estándares) (8)
-- [Agentes de IA open source y frameworks](#agentes-de-ia-open-source-y-frameworks) (34)
+- [Agentes de IA open source y frameworks](#agentes-de-ia-open-source-y-frameworks) (35)
 - [Agentes de código e IDEs](#agentes-de-código-e-ides) (28)
 - [SDKs, registro y herramientas MCP](#sdks-registro-y-herramientas-mcp) (18)
 - [Mejores servidores MCP](#mejores-servidores-mcp) (39)
@@ -101,6 +101,7 @@ Agentes de IA open source y frameworks para construir, ejecutar y orquestar agen
 - [mcp-agent](https://github.com/lastmile-ai/mcp-agent) - Biblioteca para crear agentes que combinan servidores MCP y herramientas con un modelo de orquestación claro (`Open Source`).
 - [Suna](https://github.com/kortix-ai/suna) - Agente abierto y generalista que gestiona tareas de investigación, datos y navegador desde una conversación (`Open Source`).
 - [BeeAI Framework](https://github.com/i-am-bee/bee-agent-framework) - Framework para crear y ejecutar flujos multiagente con agentes portátiles y herramientas (`Open Source`).
+- [Agent Barn](https://agentbarn.dev) - Plano de control open source que ejecuta runtimes de agentes en tu propio clúster de Kubernetes y da a los equipos una interfaz en Slack, Teams, Telegram, Discord o correo, registrando cada conversación, llamada a herramienta, log y coste (`Open Source`).
 
 ## Agentes de código e IDEs
 
@@ -534,3 +535,4 @@ Si trabajas en este repo con un agente de código, indícale [AGENTS.md](AGENTS.
 - X: [@fluyeporlaweb](https://x.com/fluyeporlaweb)
 - Telegram: [t.me/fluyeporlaweb](https://t.me/fluyeporlaweb)
 - Correo: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com)
+
