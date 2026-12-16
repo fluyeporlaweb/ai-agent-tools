@@ -11,7 +11,7 @@
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Enlaces comprobados cada semana](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes de IA open source, skills para agentes, servidores MCP y herramientas** en 16 categorías, para Claude Code, Cursor, Windsurf y cualquier cliente MCP. En inglés y español, enlaces revisados cada semana. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. ¿Quieres que tu herramienta salga aquí? Lee la [política de patrocinio](SPONSORED_PARTNERS.md).
+ai-agent-tools es un directorio curado y con enlaces revisados de **305 agentes de IA open source, skills para agentes, servidores MCP y herramientas** en 16 categorías, para Claude Code, Cursor, Windsurf y cualquier cliente MCP. En inglés y español, enlaces revisados cada semana. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. ¿Quieres que tu herramienta salga aquí? Lee la [política de patrocinio](SPONSORED_PARTNERS.md).
 
 ## Índice
 
@@ -30,7 +30,7 @@ ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes 
 - [Flujos de trabajo y orquestación](#flujos-de-trabajo-y-orquestación) (14)
 - [Voz, habla y tiempo real](#voz-habla-y-tiempo-real) (15)
 - [Guardrails y seguridad](#guardrails-y-seguridad) (12)
-- [Skills para agentes y marketplaces](#skills-para-agentes-y-marketplaces) (14)
+- [Skills para agentes y marketplaces](#skills-para-agentes-y-marketplaces) (15)
 - [Marketing, SEO y prospección](#marketing-seo-y-prospección) (10)
 - [Hecho por fluyeporlaweb](#hecho-por-fluyeporlaweb) (4)
 - [Preguntas frecuentes](#preguntas-frecuentes)
@@ -417,6 +417,7 @@ Las skills para agentes son paquetes de instrucciones reutilizables, normalmente
 - [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) - Conjunto de skills de agente para gestionar una cuenta de Instagram: investigación, ganchos, textos y un tono de publicación más humano.
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) - Skill de agente que investiga un tema en Reddit, X, YouTube, Hacker News, Polymarket y la web, y redacta un resumen con fuentes.
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Herramientas locales de FFmpeg con un contrato legible por máquinas y un servidor MCP, para que los agentes corten, subtitulen y exporten vídeo sin claves de API.
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - Cinco paquetes SKILL.md instalables para consultas médicas, interpretación de análisis en unidades SI y nutrición OMS Asia-Pacífico, respaldados por un servidor MCP remoto sin autenticación, 16 calculadoras clínicas locales (41 herramientas web) y un directorio CC BY 4.0 en 15 idiomas (`Free`).
 - [mcp.so](https://mcp.so) - Directorio de servidores MCP que ayuda a encontrar conectores para herramientas y fuentes de datos antes de crear los tuyos (`Free`).
 
 ## Marketing, SEO y prospección
