@@ -14,7 +14,7 @@ English · [Español](README.es.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Links checked weekly](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools is a curated, link-checked directory of 304 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
+ai-agent-tools is a curated, link-checked directory of 305 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
 
 ## Contents
 
@@ -33,7 +33,7 @@ ai-agent-tools is a curated, link-checked directory of 304 open source AI agents
 - [Workflow and orchestration](#workflow-and-orchestration) (14)
 - [Voice, speech and realtime](#voice-speech-and-realtime) (15)
 - [Guardrails and safety](#guardrails-and-safety) (12)
-- [Agent skills and marketplaces](#agent-skills-and-marketplaces) (14)
+- [Agent skills and marketplaces](#agent-skills-and-marketplaces) (15)
 - [Marketing, SEO and prospecting](#marketing-seo-and-prospecting) (10)
 - [Built by fluyeporlaweb](#built-by-fluyeporlaweb) (4)
 - [FAQ](#faq)
@@ -420,6 +420,7 @@ Agent skills are reusable instruction packs, usually a SKILL.md file with option
 - [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) - A set of agent skills for running an Instagram account: research, hooks, captions and a more human publishing tone.
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) - Agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then writes a sourced brief.
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local FFmpeg tools with a machine-readable contract and an MCP server, so agents can cut, subtitle and export video without API keys.
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - Five installable SKILL.md packs for medical Q&A, SI lab interpretation and WHO Asia-Pacific nutrition, backed by a zero-auth Remote MCP server, 16 core browser-private calculators (41 total web tools) and a 15-language CC BY 4.0 directory (`Free`).
 - [mcp.so](https://mcp.so) - Directory of MCP servers that helps find connectors for tools and data sources before building your own (`Free`).
 
 ## Marketing, SEO and prospecting
