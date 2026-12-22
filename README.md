@@ -521,6 +521,8 @@ This directory was curated from primary sources and from these lists, among othe
 - [tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) - Tools for serving, observing and operating LLM systems.
 - [modelcontextprotocol](https://github.com/modelcontextprotocol) - The official MCP organization: spec, SDKs, registry and inspector.
 
+Related resources on fluyeporlaweb.com: the [AI tools directory](https://fluyeporlaweb.com/herramientas/?src=github), [AI agents](https://fluyeporlaweb.com/agentes/?src=github) and [MCP servers](https://fluyeporlaweb.com/mcp/?src=github), each with a reviewed page.
+
 ## Contributing
 
 Suggestions and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening one, and follow the [Code of Conduct](CODE_OF_CONDUCT.md).

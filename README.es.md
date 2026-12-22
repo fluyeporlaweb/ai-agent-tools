@@ -520,6 +520,8 @@ Este directorio se curó a partir de fuentes primarias y de estas listas, entre 
 - [tensorchord/Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) - Herramientas para servir, observar y operar sistemas LLM.
 - [modelcontextprotocol](https://github.com/modelcontextprotocol) - La organización oficial de MCP: especificación, SDKs, registro e inspector.
 
+Recursos relacionados en fluyeporlaweb.com: el [directorio de herramientas IA](https://fluyeporlaweb.com/herramientas/?src=github), [agentes de IA](https://fluyeporlaweb.com/agentes/?src=github) y [servidores MCP](https://fluyeporlaweb.com/mcp/?src=github), cada uno con su ficha revisada.
+
 ## Contribuir
 
 Las sugerencias y los pull requests son bienvenidos. Lee [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir uno y respeta el [Código de Conducta](CODE_OF_CONDUCT.md).
