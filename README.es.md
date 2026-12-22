@@ -6,6 +6,8 @@
 
 [English](README.md) · Español
 
+> Parte de fluyeporlaweb, un directorio curado de herramientas IA, repos open source y agentes: explora [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github) o [envía tu proyecto](https://fluyeporlaweb.com/enviar/?src=github).
+
 [![GitHub stars](https://img.shields.io/github/stars/fluyeporlaweb/ai-agent-tools?style=flat)](https://github.com/fluyeporlaweb/ai-agent-tools/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)

@@ -6,6 +6,8 @@
 
 English · [Español](README.es.md)
 
+> Part of fluyeporlaweb, a curated directory of AI tools, open-source repositories, and agents: explore [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github) or [submit your project](https://fluyeporlaweb.com/enviar/?src=github).
+
 [![GitHub stars](https://img.shields.io/github/stars/fluyeporlaweb/ai-agent-tools?style=flat)](https://github.com/fluyeporlaweb/ai-agent-tools/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/fluyeporlaweb/ai-agent-tools?style=flat)](https://github.com/fluyeporlaweb/ai-agent-tools/commits/main)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
