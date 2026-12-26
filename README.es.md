@@ -397,6 +397,7 @@ Herramientas de guardrails y seguridad que validan las salidas de los agentes, b
 - [Amazon Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/) - Filtros de contenido gestionados, temas prohibidos y comprobaciones de fundamentación para modelos en Bedrock.
 - [Invariant](https://invariantlabs.ai) - Capa de seguridad y políticas para agentes: inspecciona trazas, limita herramientas y detecta inyección de prompts.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Escáner de seguridad de NVIDIA para skills de agentes: busca vulnerabilidades, patrones maliciosos, inyección de prompts y riesgo de cadena de suministro antes de instalarlas.
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Auditoría de seguridad, análisis de servidores MCP y comprobaciones de guardrails para habilidades de agentes de IA y definiciones de herramientas MCP. Sitio web: https://app.toolshield-audit.workers.dev
 - [garak LLM scanner](https://github.com/NVIDIA/garak) - Escáner que prueba aplicaciones con LLM en busca de inyección de prompts, fugas y otras debilidades habituales (`Open Source`).
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - Framework para evaluar modelos de IA con tareas estructuradas, puntuadores y registros reproducibles (`Open Source`).
 - [PyRIT](https://github.com/Azure/PyRIT) - Kit de herramientas para pruebas de seguridad ofensiva en sistemas de IA generativa con prompts adversarios automatizados (`Open Source`).
