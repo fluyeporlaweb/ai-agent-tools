@@ -398,6 +398,7 @@ Guardrails and safety tools that validate agent outputs, block prompt injection 
 - [Amazon Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/) - Managed content filters, denied topics and grounding checks for models on Bedrock.
 - [Invariant](https://invariantlabs.ai) - Security and policy layer for agents: inspect traces, constrain tools and catch prompt injection.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - NVIDIA's security scanner for agent skills: it looks for vulnerabilities, malicious patterns, prompt injection and supply-chain risk before you install them.
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Security audit, MCP server scanning, and guardrail checks for AI agent skills and MCP tool definitions. Live: https://app.toolshield-audit.workers.dev
 - [garak LLM scanner](https://github.com/NVIDIA/garak) - Scanner that probes LLM applications for prompt injection, leakage and other common weaknesses (`Open Source`).
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - Framework for evaluating AI models with structured tasks, scorers and reproducible logs (`Open Source`).
 - [PyRIT](https://github.com/Azure/PyRIT) - Toolkit for red-teaming generative AI systems with automated adversarial prompts and scoring (`Open Source`).
