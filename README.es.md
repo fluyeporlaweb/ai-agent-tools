@@ -33,7 +33,7 @@ ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes 
 - [Voz, habla y tiempo real](#voz-habla-y-tiempo-real) (15)
 - [Guardrails y seguridad](#guardrails-y-seguridad) (12)
 - [Skills para agentes y marketplaces](#skills-para-agentes-y-marketplaces) (14)
-- [Marketing, SEO y prospección](#marketing-seo-y-prospección) (10)
+- [Marketing, SEO y prospección](#marketing-seo-y-prospección) (11)
 - [Hecho por fluyeporlaweb](#hecho-por-fluyeporlaweb) (4)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Visto en nuestros vídeos](#visto-en-nuestros-vídeos)
@@ -430,6 +430,7 @@ APIs y plataformas que los flujos de agentes usan para encontrar leads, enriquec
 - [Hunter](https://hunter.io) - Herramienta para encontrar y verificar direcciones de correo profesionales de un dominio durante la prospección (`Freemium`).
 - [PhantomBuster](https://phantombuster.com) - Herramienta de automatización para redes sociales que ayuda a captar contactos y ejecutar tareas repetitivas de prospección (`Freemium`).
 - [Instantly](https://instantly.ai) - Plataforma de prospección para gestionar secuencias de correo en frío, seguimientos y respuestas desde varias bandejas (`Freemium`).
+- [Leadsets](https://www.leadsets.ai) - API de datos de contactos B2B y servidor MCP remoto que permite a los agentes buscar personas y empresas, enriquecer registros y verificar correos de trabajo (`Freemium`).
 - [Ahrefs](https://ahrefs.com) - Plataforma SEO para investigar palabras clave, analizar enlaces y seguir la visibilidad en buscadores con el tiempo (`Freemium`).
 - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - Rastreador que audita sitios web en busca de enlaces rotos, redirecciones y problemas de página antes del lanzamiento o durante el mantenimiento (`Freemium`).
 - [AlsoAsked](https://alsoasked.com) - Herramienta que mapea preguntas relacionadas en los resultados de búsqueda para planificar contenidos según la intención real (`Freemium`).
