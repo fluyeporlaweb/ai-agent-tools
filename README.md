@@ -34,7 +34,7 @@ ai-agent-tools is a curated, link-checked directory of 304 open source AI agents
 - [Voice, speech and realtime](#voice-speech-and-realtime) (15)
 - [Guardrails and safety](#guardrails-and-safety) (12)
 - [Agent skills and marketplaces](#agent-skills-and-marketplaces) (14)
-- [Marketing, SEO and prospecting](#marketing-seo-and-prospecting) (10)
+- [Marketing, SEO and prospecting](#marketing-seo-and-prospecting) (11)
 - [Built by fluyeporlaweb](#built-by-fluyeporlaweb) (4)
 - [FAQ](#faq)
 - [Seen in our videos](#seen-in-our-videos)
@@ -431,6 +431,7 @@ APIs and platforms that agent workflows use to find leads, enrich accounts and r
 - [Hunter](https://hunter.io) - Tool for finding and verifying professional email addresses from a domain during outreach work (`Freemium`).
 - [PhantomBuster](https://phantombuster.com) - Automation tool for social platforms that helps collect leads and run repetitive outreach tasks (`Freemium`).
 - [Instantly](https://instantly.ai) - Outreach platform for managing cold email sequences, follow-ups and replies across several inboxes (`Freemium`).
+- [Leadsets](https://www.leadsets.ai) - B2B contact data API and remote MCP server that lets agents search people and companies, enrich records and verify work emails (`Freemium`).
 - [Ahrefs](https://ahrefs.com) - SEO platform for keyword research, backlink analysis and tracking search visibility over time (`Freemium`).
 - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - Crawler that audits websites for broken links, redirects and on-page issues before launch or during maintenance (`Freemium`).
 - [AlsoAsked](https://alsoasked.com) - Tool that maps related questions from search results to plan content around real user intent (`Freemium`).
