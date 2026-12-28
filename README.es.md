@@ -32,7 +32,7 @@ ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes 
 - [Flujos de trabajo y orquestación](#flujos-de-trabajo-y-orquestación) (14)
 - [Voz, habla y tiempo real](#voz-habla-y-tiempo-real) (15)
 - [Guardrails y seguridad](#guardrails-y-seguridad) (12)
-- [Skills para agentes y marketplaces](#skills-para-agentes-y-marketplaces) (14)
+- [Skills para agentes y marketplaces](#skills-para-agentes-y-marketplaces) (15)
 - [Marketing, SEO y prospección](#marketing-seo-y-prospección) (10)
 - [Hecho por fluyeporlaweb](#hecho-por-fluyeporlaweb) (4)
 - [Preguntas frecuentes](#preguntas-frecuentes)
@@ -420,6 +420,7 @@ Las skills para agentes son paquetes de instrucciones reutilizables, normalmente
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) - Skill de agente que investiga un tema en Reddit, X, YouTube, Hacker News, Polymarket y la web, y redacta un resumen con fuentes.
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Herramientas locales de FFmpeg con un contrato legible por máquinas y un servidor MCP, para que los agentes corten, subtitulen y exporten vídeo sin claves de API.
 - [mcp.so](https://mcp.so) - Directorio de servidores MCP que ayuda a encontrar conectores para herramientas y fuentes de datos antes de crear los tuyos (`Free`).
+- [LLM Skill Factory](https://github.com/Mine-FNL/LLM-Skill-Factory-Tool) - Estudio local y CLI para crear, versionar y evaluar archivos SKILL.md, con un arnés de evaluación que compara el modelo base con base más skill y devuelve un intervalo de confianza del 95 % por bootstrap (`Open Source`).
 
 ## Marketing, SEO y prospección
 
