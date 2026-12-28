@@ -33,7 +33,7 @@ ai-agent-tools is a curated, link-checked directory of 304 open source AI agents
 - [Workflow and orchestration](#workflow-and-orchestration) (14)
 - [Voice, speech and realtime](#voice-speech-and-realtime) (15)
 - [Guardrails and safety](#guardrails-and-safety) (12)
-- [Agent skills and marketplaces](#agent-skills-and-marketplaces) (14)
+- [Agent skills and marketplaces](#agent-skills-and-marketplaces) (15)
 - [Marketing, SEO and prospecting](#marketing-seo-and-prospecting) (10)
 - [Built by fluyeporlaweb](#built-by-fluyeporlaweb) (4)
 - [FAQ](#faq)
@@ -421,6 +421,7 @@ Agent skills are reusable instruction packs, usually a SKILL.md file with option
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) - Agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then writes a sourced brief.
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local FFmpeg tools with a machine-readable contract and an MCP server, so agents can cut, subtitle and export video without API keys.
 - [mcp.so](https://mcp.so) - Directory of MCP servers that helps find connectors for tools and data sources before building your own (`Free`).
+- [LLM Skill Factory](https://github.com/Mine-FNL/LLM-Skill-Factory-Tool) - Local studio and CLI for authoring, versioning and evaluating SKILL.md files, with an eval harness that compares base against base plus skill and reports a bootstrap 95% confidence interval (`Open Source`).
 
 ## Marketing, SEO and prospecting
 
