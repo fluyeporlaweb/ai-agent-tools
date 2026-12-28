@@ -28,7 +28,7 @@ An awesome list, not a monorepo of every tool we build. Entries are curated (one
 - Workflow and orchestration (14): https://github.com/fluyeporlaweb/ai-agent-tools#workflow-and-orchestration
 - Voice, speech and realtime (15): https://github.com/fluyeporlaweb/ai-agent-tools#voice-speech-and-realtime
 - Guardrails and safety (12): https://github.com/fluyeporlaweb/ai-agent-tools#guardrails-and-safety
-- Agent skills and marketplaces (14): https://github.com/fluyeporlaweb/ai-agent-tools#agent-skills-and-marketplaces
+- Agent skills and marketplaces (15): https://github.com/fluyeporlaweb/ai-agent-tools#agent-skills-and-marketplaces
 - Marketing, SEO and prospecting (10): https://github.com/fluyeporlaweb/ai-agent-tools#marketing-seo-and-prospecting
 - Built by fluyeporlaweb (4): https://github.com/fluyeporlaweb/ai-agent-tools#built-by-fluyeporlaweb
 
