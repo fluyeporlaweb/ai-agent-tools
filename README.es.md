@@ -203,6 +203,7 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [Microsoft MCP servers](https://github.com/microsoft/mcp) - Servidores MCP de Microsoft para conectar agentes con productos, documentación y servicios de desarrollo (`Open Source`).
 - [Docker MCP Catalog](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) - Catálogo de servidores MCP distribuidos a través de Docker para facilitar la instalación y mantener ejecuciones coherentes (`Open Source`).
 - [SocialMediaScraper](https://github.com/aistudio12/socialmediascraper-mcp-node) - Adaptador stdio local MIT para consultar esquemas de datos sociales y preparar peticiones sin enviarlas; la obtención de datos reales requiere una clave de API del servicio (`Open Source`).
+- [NENE Video MCP](https://nene.video/can-claude-make-videos) - Servidor MCP remoto (`https://mcp.nene.video/mcp`) para generación de video con IA, motion graphics a 60fps y vistas previas de imágenes desde agentes de código. [GitHub](https://github.com/tengbot/nene-video-mcp).
 
 ## Clientes y hosts MCP
 
