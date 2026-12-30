@@ -14,7 +14,7 @@ English · [Español](README.es.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Links checked weekly](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools is a curated, link-checked directory of 304 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
+ai-agent-tools is a curated, link-checked directory of 305 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
 
 ## Contents
 
@@ -23,7 +23,7 @@ ai-agent-tools is a curated, link-checked directory of 304 open source AI agents
 - [Open source AI agents and frameworks](#open-source-ai-agents-and-frameworks) (34)
 - [Coding agents and IDEs](#coding-agents-and-ides) (28)
 - [MCP SDKs, registry and tooling](#mcp-sdks-registry-and-tooling) (18)
-- [Best MCP servers](#best-mcp-servers) (39)
+- [Best MCP servers](#best-mcp-servers) (40)
 - [MCP clients and hosts](#mcp-clients-and-hosts) (12)
 - [Browser, computer use and sandboxes](#browser-computer-use-and-sandboxes) (24)
 - [Data, scraping and search APIs](#data-scraping-and-search-apis) (14)
@@ -192,6 +192,7 @@ The best MCP servers give an agent access to code, databases, browsers, search a
 - [Exa MCP](https://github.com/exa-labs/exa-mcp-server) - MCP server for Exa's neural web search and contents API.
 - [Tavily MCP](https://docs.tavily.com/documentation/mcp) - MCP server for Tavily's search and extract APIs, built for agents.
 - [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) - Official Brave Search MCP server for web, image, news and video search.
+- [Altworthy MCP](https://altworthy.com/agents) - Find alternatives to Big Tech apps and check who owns each one using dated sources.
 - [Qdrant MCP](https://github.com/qdrant/mcp-server-qdrant) - Official Qdrant MCP server for storing and retrieving semantic memories.
 - [AWS MCP Servers](https://github.com/awslabs/mcp) - Collection of MCP servers that connect agents to AWS services and infrastructure workflows (`Open Source`).
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) - MCP server that lets agents work with Terraform configurations and infrastructure definitions (`Open Source`).

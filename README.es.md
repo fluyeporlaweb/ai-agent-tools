@@ -13,7 +13,7 @@
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Enlaces comprobados cada semana](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes de IA open source, skills para agentes, servidores MCP y herramientas** en 16 categorías, para Claude Code, Cursor, Windsurf y cualquier cliente MCP. En inglés y español, enlaces revisados cada semana. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. ¿Quieres que tu herramienta salga aquí? Lee la [política de patrocinio](SPONSORED_PARTNERS.md).
+ai-agent-tools es un directorio curado y con enlaces revisados de **305 agentes de IA open source, skills para agentes, servidores MCP y herramientas** en 16 categorías, para Claude Code, Cursor, Windsurf y cualquier cliente MCP. En inglés y español, enlaces revisados cada semana. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. ¿Quieres que tu herramienta salga aquí? Lee la [política de patrocinio](SPONSORED_PARTNERS.md).
 
 ## Índice
 
@@ -22,7 +22,7 @@ ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes 
 - [Agentes de IA open source y frameworks](#agentes-de-ia-open-source-y-frameworks) (34)
 - [Agentes de código e IDEs](#agentes-de-código-e-ides) (28)
 - [SDKs, registro y herramientas MCP](#sdks-registro-y-herramientas-mcp) (18)
-- [Mejores servidores MCP](#mejores-servidores-mcp) (39)
+- [Mejores servidores MCP](#mejores-servidores-mcp) (40)
 - [Clientes y hosts MCP](#clientes-y-hosts-mcp) (12)
 - [Navegador, computer use y sandboxes](#navegador-computer-use-y-sandboxes) (24)
 - [APIs de datos, scraping y búsqueda](#apis-de-datos-scraping-y-búsqueda) (14)
@@ -191,6 +191,7 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [Exa MCP](https://github.com/exa-labs/exa-mcp-server) - Servidor MCP para la búsqueda web neuronal y la API de contenidos de Exa.
 - [Tavily MCP](https://docs.tavily.com/documentation/mcp) - Servidor MCP para las APIs de búsqueda y extracción de Tavily, pensadas para agentes.
 - [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) - Servidor MCP oficial de Brave Search para búsqueda web, de imágenes, noticias y vídeo.
+- [Altworthy MCP](https://altworthy.com/agents) - Permite encontrar alternativas a las aplicaciones de las grandes tecnológicas y comprobar a quién pertenece cada una con fuentes fechadas.
 - [Qdrant MCP](https://github.com/qdrant/mcp-server-qdrant) - Servidor MCP oficial de Qdrant para almacenar y recuperar memorias semánticas.
 - [AWS MCP Servers](https://github.com/awslabs/mcp) - Colección de servidores MCP que conectan agentes con servicios de AWS y flujos de infraestructura (`Open Source`).
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) - Servidor MCP que permite a los agentes trabajar con configuraciones de Terraform y definiciones de infraestructura (`Open Source`).
